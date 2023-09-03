@@ -1,6 +1,3 @@
-# 1. Welcome to the **Joud** wiki!
-## 2. hi 
-### 3. how are u ?
-| first | second |
-     | ____ | ___ |
-     | **joud**  | alharyhi |
+# Table of content 
+1. [Functional documentation](#)
+2. [Task oriented documentation](#)
