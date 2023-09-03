@@ -8,4 +8,7 @@
 </div>
 
 ## For any inquiries or support, please email us at [joud2004as@gmail.com](mailto: joud2004as@gmail.com)
-
+ 
+| **Functional documentation** | **Task oriented documentation**  |
+|--------------| ------------- |
+|briefly | step by step |
