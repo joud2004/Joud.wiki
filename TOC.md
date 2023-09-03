@@ -1,5 +1,5 @@
 # Table of content 
-1. [Functional documentation](#functional-docmentation)
+1. [Functional documentation](#functional-documentation)
 2. [Task oriented documentation](#task-oriented-documentation)
 <div align="left">
 <a href="https://youtu.be/ca17qMUej_M?feature=shared=Z-vZuBX0Cmk">
