@@ -7,5 +7,5 @@
 </a>
 </div>
 
-## For any inquiries or support, please email us at [support@example.com](mailto:support@example.com)
+## For any inquiries or support, please email us at [joud2004as@gmail.com](mailto: joud2004as@gmail.com)
 
