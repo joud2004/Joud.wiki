@@ -1,4 +1,5 @@
 # Task oriented documentation 
+## The calculator is used to perform mathematical operations such as multiplication,addition, division and subtraction 
 1. Addition (+): Used to perform the addition operation between numbers. For example, if you enter the numbers 2 and 3 and press the addition button, the calculator will display the result as 5.
 
 2. Subtraction (-): Used to perform the subtraction operation between numbers. For example, if you enter the numbers 5 and 3 and press the subtraction button, the calculator will display the result as 2.
